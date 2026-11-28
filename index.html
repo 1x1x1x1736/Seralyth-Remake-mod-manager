@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#080d16" />
   <title>Seralyth Remake â€” Mod Manager &amp; Loader</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%237cf2ff'/%3E%3Cstop offset='1' stop-color='%23a57cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Segoe UI' font-size='38' font-weight='800' text-anchor='middle' fill='%2307111d'%3ES%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=v1-2-5b" />
-  <script src="script.js?v=v1-2-5b" defer></script>
+  <link rel="stylesheet" href="styles.css?v=v1-2-5c" />
+  <script src="script.js?v=v1-2-5c" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -280,5 +280,38 @@
       <span>Built for the mod menu workflow.</span>
     </div>
   </footer>
+
+  <div class="modal-backdrop" id="publishModal" hidden>
+    <div class="publish-modal" role="dialog" aria-modal="true" aria-labelledby="publishModalTitle">
+      <div class="publish-modal-head">
+        <div>
+          <span class="eyebrow">Owner publish</span>
+          <h2 id="publishModalTitle">Publish EXE</h2>
+        </div>
+        <button class="modal-close" id="publishModalClose" type="button" aria-label="Close publish dialog">&times;</button>
+      </div>
+
+      <p class="muted">
+        Choose the exact Debug EXE from <code>bin\Debug\net9.0-windows\Seralyth Remake.exe</code>.
+        It publishes GitHub and the website.
+      </p>
+
+      <label class="file-drop" id="publishFileDrop" for="publishFile">
+        <input id="publishFile" type="file" accept=".exe,application/octet-stream" hidden />
+        <span class="file-drop-icon">EXE</span>
+        <span class="file-drop-text" id="publishFileText">Click to choose Seralyth Remake.exe</span>
+      </label>
+
+      <label class="publish-field-label" for="publishVersion">Version</label>
+      <input class="publish-field" id="publishVersion" type="text" value="1.2.6" spellcheck="false" />
+
+      <p class="notice" id="publishModalNotice" role="status" hidden></p>
+
+      <div class="publish-modal-actions">
+        <button class="btn btn-ghost" id="publishCancel" type="button">Cancel</button>
+        <button class="btn" id="publishConfirm" type="button">Publish</button>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

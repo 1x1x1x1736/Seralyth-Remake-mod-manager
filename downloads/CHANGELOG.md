@@ -7,7 +7,7 @@ A running log of menu/mod updates and manager changes. **Newest entries go at th
 Copy this block under `## Updates`, fill it in, and keep the date format `YYYY-MM-DD`:
 
 ```md
-### YYYY-MM-DD Ã¢â‚¬â€ Menu name
+### YYYY-MM-DD ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Menu name
 - **Tag:** LEGAL / ILLEGAL / LEGAL + ILLEGAL
 - **Version:**
 - **What changed:**
@@ -18,6 +18,14 @@ Copy this block under `## Updates`, fill it in, and keep the date format `YYYY-M
 For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>.md` too. Those files are copied beside the EXE and embedded inside it, so other people can read them from the project or from the mod's **LOG** button.
 
 ## Updates
+
+### 2026-11-28 - Loader v1.2.7 released
+
+- **Tag:** N/A
+- **Version:** Manager 1.2.7
+- **What changed:** Published the Windows loader and Linux x64 build from current sources, plus the exact raw Debug EXE as `Seralyth.Remake.Debug.exe`. No mod DLL mirrors are attached.
+- **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
+- **Notes:** Published assets contain no source code, Discord token, `config.json`, `loaders.json`, `role-codes.json`, paid DLL or private bot package. Paid stays inject-only and key-gated.
 
 ### 2026-11-28 - Loader v1.2.6 released
 
@@ -35,7 +43,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
 - **Notes:** Published assets contain no source code, Discord token, `config.json`, `loaders.json`, `role-codes.json`, paid DLL or private bot package. Paid stays inject-only and key-gated.
 
-### 2026-11-28 Ã¢â‚¬â€ Loader v1.2.4 released
+### 2026-11-28 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader v1.2.4 released
 
 - **Tag:** N/A
 - **Version:** Manager 1.2.4
@@ -43,7 +51,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
 - **Notes:** Published assets contain no source code, Discord token, `config.json`, `loaders.json`, `role-codes.json`, paid DLL or private bot package. No menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated. A local-only Publish EXE button was added for the owner in Debug builds.
 
-### 2026-11-28 Ã¢â‚¬â€ Loader v1.2.3 released
+### 2026-11-28 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader v1.2.3 released
 
 - **Tag:** N/A
 - **Version:** Manager 1.2.3
@@ -51,7 +59,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
 - **Notes:** Published assets contain no source code, Discord token, `config.json`, `loaders.json`, `role-codes.json`, paid DLL or private bot package. No menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
 
-### 2026-11-28 Ã¢â‚¬â€ Axiom by Malo
+### 2026-11-28 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Axiom by Malo
 
 - **Tag:** ILLEGAL
 - **Version:** Latest
@@ -59,7 +67,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe (`Axiom.dll` is also mirrored as a Release asset).
 - **Notes:** Tag stays ILLEGAL. The DLL and screenshot are bundled into the manager and published on the website; no source code, bot config or token is added to the public repository. No menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
 
-### 2026-11-28 Ã¢â‚¬â€ Loader v1.2.2 released
+### 2026-11-28 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader v1.2.2 released
 
 - **Tag:** N/A
 - **Version:** Manager 1.2.2
@@ -67,7 +75,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
 - **Notes:** Published assets contain no source code, Discord token, `config.json`, `loaders.json`, `role-codes.json`, paid DLL or private bot package. No menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
 
-### 2026-11-28 Ã¢â‚¬â€ Rexon Menu Free + Atlas Remade
+### 2026-11-28 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Rexon Menu Free + Atlas Remade
 
 - **Tag:** ILLEGAL
 - **Version:** Free / 1.0.0
@@ -75,7 +83,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Manager v1.2.2: https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe (both DLLs bundled and mirrored as release assets).
 - **Notes:** Tag stays ILLEGAL for both menus. The screenshots and DLLs are bundled into the manager; the DLLs are also mirrored as Release assets. No source code, bot config or token is added to the public repository. Install and inject use the bundled DLLs with the mirrors as fallback; no menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
 
-### 2026-11-28 Ã¢â‚¬â€ Menu update ages
+### 2026-11-28 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Menu update ages
 
 - **Tag:** N/A
 - **Version:** Local Windows build + website
@@ -83,7 +91,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local build only; the website download currently points to v1.2.1.
 - **Notes:** Cosmetic state only. Each menu uses its own dated change-log entry; no DLL, saved theme, layout, keybind, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
 
-### 2026-11-28 Ã¢â‚¬â€ Moving NEW badge
+### 2026-11-28 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Moving NEW badge
 
 - **Tag:** N/A
 - **Version:** Local Windows build + website
@@ -91,7 +99,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local build only; the website download currently points to v1.2.1.
 - **Notes:** Cosmetic state only. Adds a small `new-menu-badge.json` in AppData and a website localStorage key. No DLL, saved theme, keybind, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
 
-### 2026-11-27 Ã¢â‚¬â€ Fancy theme tooltips
+### 2026-11-27 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Fancy theme tooltips
 
 - **Tag:** N/A
 - **Version:** Local Windows build + website
@@ -99,15 +107,15 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local build only; the website download currently points to v1.2.1.
 - **Notes:** Visual-only change. Saved themes and layouts still apply exactly as before. No DLL, preference, keybind, theme, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-27 Ã¢â‚¬â€ EXE icon
+### 2026-11-27 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â EXE icon
 
 - **Tag:** N/A
 - **Version:** Local Windows build
-- **What changed:** Added a custom Seralyth icon to `Seralyth Remake.exe` Ã¢â‚¬â€ a cyan-to-purple gradient tile with the dark `S` used on the website. The icon is embedded in the single-file EXE, so it shows in Explorer and the taskbar without extra files.
+- **What changed:** Added a custom Seralyth icon to `Seralyth Remake.exe` ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â a cyan-to-purple gradient tile with the dark `S` used on the website. The icon is embedded in the single-file EXE, so it shows in Explorer and the taskbar without extra files.
 - **Download:** Local build only; the website download currently points to v1.2.1.
 - **Notes:** Visual-only change. The icon source and full loader source are not published in this repository. No DLL, preference, keybind, theme, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Loader v1.2.1 released
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader v1.2.1 released
 
 - **Tag:** N/A
 - **Version:** Manager 1.2.1
@@ -115,15 +123,15 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
 - **Notes:** Published assets contain no Discord token, `config.json`, `loaders.json`, `role-codes.json` or private bot package. No DLL, menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Lag Menu auto updater
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Lag Menu auto updater
 
 - **Tag:** ILLEGAL
-- **Version:** Latest Ã¢â‚¬â€ lagmenu.lol
+- **Version:** Latest ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â lagmenu.lol
 - **What changed:** Lag Menu now auto-updates from `http://lagmenu.lol/Install/LagMenu.dll` on manager startup. The DLL is downloaded to a private AppData cache, checked for a valid PE header and SHA-256, and then preferred for both download/install and injection. The bundled copy remains a fallback if the update site is unavailable.
 - **Download:** http://lagmenu.lol/Install/LagMenu.dll
 - **Notes:** Tag stays ILLEGAL. Protected menu folders, preferences, keybinds, themes, achievements and room/vote state are never touched. No other menu's update source changed.
 
-### 2026-11-26 Ã¢â‚¬â€ Manager update notifier
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager update notifier
 
 - **Tag:** N/A
 - **Version:** Manager 1.2.0
@@ -131,7 +139,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local Windows build updated; public EXE not republished yet
 - **Notes:** Bump `<Version>` in `WpfApp3/WpfApp3.csproj` when publishing each new tag (for example `v1.2.1`). The private DLL updater is unchanged, and no DLL, menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Private in-channel loader code
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Private in-channel loader code
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -139,7 +147,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local bot rebuilt and restarted; public release not republished yet
 - **Notes:** The old public channel reply that exposed the key to everyone is gone. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Automatic Linux release build
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Automatic Linux release build
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -147,7 +155,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** `Website/downloads/Seralyth.Remake.Linux.x64.tar.gz` refreshed locally; public release tarball not republished yet
 - **Notes:** Added `Build-Linux.ps1` and an MSBuild Release target. No files under the protected `Seralyth-Menu-4.8.5 (1)` folder are read for deletion or cleaned. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Settings category sound
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Settings category sound
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -155,7 +163,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local build updated; public EXE not republished yet
 - **Notes:** The suppression now uses a short time window, so programmatic navigation cannot accidentally mute a later unrelated button. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Obfuscated release build
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Obfuscated release build
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -163,7 +171,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local obfuscated build verified; public EXE not republished yet
 - **Notes:** The obfuscated EXE was smoke-tested and starts cleanly. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Full-screen photo fit
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Full-screen photo fit
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -171,23 +179,23 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local build updated; public EXE not republished yet
 - **Notes:** Display-only fix. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Category navigation sound
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Category navigation sound
 
 - **Tag:** N/A
 - **Version:** N/A
-- **What changed:** Switching loader categories Ã¢â‚¬â€ All mods, Legal, Illegal, Installed, Ranks, Injecting and the filter pills Ã¢â‚¬â€ now plays a short navigation tone. The ordinary button click is suppressed for those controls so the sounds do not overlap.
+- **What changed:** Switching loader categories ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â All mods, Legal, Illegal, Installed, Ranks, Injecting and the filter pills ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â now plays a short navigation tone. The ordinary button click is suppressed for those controls so the sounds do not overlap.
 - **Download:** Local build updated; public EXE not republished yet
 - **Notes:** Uses the existing sound toggle and volume setting. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Full-screen mod details
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Full-screen mod details
 
 - **Tag:** N/A
 - **Version:** N/A
-- **What changed:** Clicking a mod card now opens that mod's details as a full-page view, like Settings. Added a **Ã¢â€ Â Back to mods** button; **Esc**, search, filter changes, Settings and Change log also return to the library. The card **LOG** button opens the same full-page view with the change log expanded.
+- **What changed:** Clicking a mod card now opens that mod's details as a full-page view, like Settings. Added a **ÃƒÂ¢Ã¢â‚¬Â Ã‚Â Back to mods** button; **Esc**, search, filter changes, Settings and Change log also return to the library. The card **LOG** button opens the same full-page view with the change log expanded.
 - **Download:** Local build updated; public EXE not republished yet
 - **Notes:** UI-only change. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched. Paid remains inject-only and key-gated.
 
-### 2026-11-26 Ã¢â‚¬â€ Loader theme crash fix
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader theme crash fix
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -195,7 +203,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local build fixed; public EXE not republished yet
 - **Notes:** Display-only fix. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Website design picker cache fix
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Website design picker cache fix
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -203,23 +211,23 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Website published
 - **Notes:** Static HTML change only. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Website layout designs
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Website layout designs
 
 - **Tag:** N/A
 - **Version:** N/A
-- **What changed:** Added a **Layout** section to the website design picker with **Default**, **Compact**, **Glassy** and **Bold**. Layout is saved separately from the colour palette, and the picker label now shows both, e.g. `Midnight Ã‚Â· Compact`. Compact tightens spacing, Glassy adds translucent panels and stronger blur, Bold uses thicker borders and stronger type.
+- **What changed:** Added a **Layout** section to the website design picker with **Default**, **Compact**, **Glassy** and **Bold**. Layout is saved separately from the colour palette, and the picker label now shows both, e.g. `Midnight Ãƒâ€šÃ‚Â· Compact`. Compact tightens spacing, Glassy adds translucent panels and stronger blur, Bold uses thicker borders and stronger type.
 - **Download:** Website published
 - **Notes:** Static CSS/JS only. No DLL, preference, keybind, theme file, achievement, room/vote state or per-version config folder is touched, and no external dependency or payment is required.
 
-### 2026-11-26 Ã¢â‚¬â€ Website-style themes
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Website-style themes
 
 - **Tag:** N/A
 - **Version:** N/A
-- **What changed:** Added five colour themes Ã¢â‚¬â€ **Midnight**, **Ember**, **Matrix**, **Rose** and **Arctic** Ã¢â‚¬â€ to the static website, the Windows loader and the Avalonia app. The website has a theme picker in the nav that saves to browser storage; the loaders have matching named presets in Settings that save with the other theme settings. Existing custom background colours still work and are marked **custom**.
+- **What changed:** Added five colour themes ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â **Midnight**, **Ember**, **Matrix**, **Rose** and **Arctic** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â to the static website, the Windows loader and the Avalonia app. The website has a theme picker in the nav that saves to browser storage; the loaders have matching named presets in Settings that save with the other theme settings. Existing custom background colours still work and are marked **custom**.
 - **Download:** Website published; loader EXE not republished yet
 - **Notes:** Display-only. No DLL, menu preference, keybind, theme file, achievement, room/vote state or per-version config folder is deleted or rewritten. Paid stays inject-only and key-gated.
 
-### 2026-11-26 Ã¢â‚¬â€ Seralyth Remake author
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake author
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -227,7 +235,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** N/A (metadata change; not republished yet)
 - **Notes:** Display-only. No DLL, preference, keybind, theme, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Loader (official / unofficial badges)
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader (official / unofficial badges)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -235,7 +243,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** N/A (loader UI change; not republished yet)
 - **Notes:** This is display-only. No DLL, preference, keybind, theme, achievement, room/vote state or per-version config folder is touched, and Paid remains inject-only and key-gated.
 
-### 2026-11-26 Ã¢â‚¬â€ Loader (Paid injection fix)
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader (Paid injection fix)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -243,15 +251,15 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** N/A (loader source change; not republished yet)
 - **Notes:** The Paid DLL is still injected for one session only, never downloaded or installed into `BepInEx\plugins`. No DLL preference, keybind, theme, achievement, room/vote state or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Loader (welcome role code)
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Loader (welcome role code)
 
 - **Tag:** N/A
 - **Version:** N/A
 - **What changed:** The Windows loader now shows a welcome card until the Loader User role is granted. Clicking **Yes, get a code** creates a random 4-digit code with a **Copy code** button; paste it into the Discord bot's **I have a code** box (or `/redeem`) and the bot grants only the Loader User role. The loader checks the private `DiscordBot\role-codes.json` ledger every few seconds and automatically clears the welcome card once the role is granted. Choosing **Paid** now always opens the key-entry box (prefilled with any saved key) above the welcome card and focuses it before the one-session injection.
 - **Download:** N/A (loader/bot source change; not republished yet)
-- **Notes:** Codes expire after 10 minutes, are single-use, and are limited to five wrong attempts per Discord user. A 4-digit code never grants Buyer or a paid key Ã¢â‚¬â€ longer keys still follow the existing redeem flow. Paid stays inject-only and is still validated every time; no DLL, preference, keybind or per-version config folder is touched.
+- **Notes:** Codes expire after 10 minutes, are single-use, and are limited to five wrong attempts per Discord user. A 4-digit code never grants Buyer or a paid key ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â longer keys still follow the existing redeem flow. Paid stays inject-only and is still validated every time; no DLL, preference, keybind or per-version config folder is touched.
 
-### 2026-11-26 Ã¢â‚¬â€ Stable public website (GitHub Pages + Releases)
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Stable public website (GitHub Pages + Releases)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -259,7 +267,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://1x1x1x1736.github.io/Seralyth-Remake-mod-manager/
 - **Notes:** No payment or account card was needed. GitHub renames the EXE asset to `Seralyth.Remake.exe`. The Discord bot folder was intentionally not published because `config.json` contains a live token; `Malachis_Menu_Reborn.dll` was also left out while Defender blocks reading it. The quick-tunnel URL is retired.
 
-### 2026-11-26 Ã¢â‚¬â€ Permanent hosting (setup ready)
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Permanent hosting (setup ready)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -267,7 +275,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Pending deployment; the quick-tunnel URL remains the temporary fallback until then.
 - **Notes:** Cloudflare login is done through `npx wrangler login`; no token is stored in the repo. Large downloads stay in R2 because Cloudflare Pages has a 25 MiB per-file asset limit.
 
-### 2026-11-26 Ã¢â‚¬â€ Website link restored
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Website link restored
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -275,7 +283,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://uses-then-shift-pursue.trycloudflare.com/
 - **Notes:** Quick-tunnel URLs are temporary and change whenever the tunnel is restarted. A permanent R2/Pages deployment is still needed for a stable link.
 
-### 2026-11-26 Ã¢â‚¬â€ Manager / Discord bot (saved key)
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager / Discord bot (saved key)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -283,7 +291,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** N/A (manager/bot source change)
 - **Notes:** Entering and unlocking a Paid key still saves it. No key is sent to the website or stored in a new location.
 
-### 2026-11-26 Ã¢â‚¬â€ Lag Menu (updated DLL)
+### 2026-11-26 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Lag Menu (updated DLL)
 
 - **Tag:** ILLEGAL
 - **Version:** Latest (updated 2026-11-26 DLL)
@@ -291,7 +299,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Cloudflare mirror: https://uses-then-shift-pursue.trycloudflare.com/downloads/mods/LagMenu.dll (local copy: `WpfApp3\Assets\Mods\LagMenu.dll`)
 - **Notes:** Tag stays ILLEGAL. Manager rebuilds are still blocked until `Malachis_Menu_Reborn.dll` is restored/unblocked.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (antivirus false positive)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (antivirus false positive)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -299,7 +307,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://uses-then-shift-pursue.trycloudflare.com/downloads/Seralyth%20Remake.exe
 - **Notes:** No antivirus setting needs to be disabled. A manager EXE copied without its `Assets\Mods` folder will use the Downloads copies or the Cloudflare mirror; the file picker also works.
 
-### 2026-11-25 Ã¢â‚¬â€ Novalight / Malachi Reborn / Lag Menu / StupidTemplate (updated DLLs)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Novalight / Malachi Reborn / Lag Menu / StupidTemplate (updated DLLs)
 
 - **Tag:** ILLEGAL
 - **Version:** Updated 2026-11-25 files you supplied
@@ -307,7 +315,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://uses-then-shift-pursue.trycloudflare.com/downloads/mods/ (local copies: `WpfApp3\Assets\Mods\` and `Website\downloads\mods\`)
 - **Notes:** Tags stay ILLEGAL. No preferences, keybinds or config folders were touched.
 
-### 2026-11-25 Ã¢â‚¬â€ Website + manager (Linux download)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Website + manager (Linux download)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -315,7 +323,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Cloudflare link: https://uses-then-shift-pursue.trycloudflare.com/downloads/Seralyth.Remake.Linux.x64.tar.gz (local copy: `Website\downloads\Seralyth.Remake.Linux.x64.tar.gz`)
 - **Notes:** Extract the archive and run `Seralyth Remake` from the extracted folder. No .NET install is needed. The bundled Discord access bot ships with the Windows EXE only.
 
-### 2026-11-25 Ã¢â‚¬â€ Website + manager (ranks)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Website + manager (ranks)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -323,7 +331,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled in `Seralyth Remake.exe` and on the static website
 - **Notes:** The manager's Ranks page, nav tooltip and status text now match the website podium. Existing install state, preferences and per-version config folders are untouched.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (private GitHub auto-updates)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (private GitHub auto-updates)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -331,7 +339,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled in `Seralyth Remake.exe`
 - **Notes:** No token or client secret is bundled with the EXE. Paid DLLs are never auto-updated. Setup guide and `versions.example.json` are in the repository root. Existing preferences, keybinds, themes, and per-version config folders are untouched.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (library card sound)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (library card sound)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -339,7 +347,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled in `Seralyth Remake.exe`
 - **Notes:** Mute and volume settings still apply.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (instant button sounds)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (instant button sounds)
 
 - **Tag:** N/A
 - **Version:** N/A
@@ -347,7 +355,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled in `Seralyth Remake.exe`
 - **Notes:** Volume and mute settings are unchanged.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (updated 14 DLLs)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (updated 14 DLLs)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 10.0.6
@@ -355,7 +363,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Exact source paths under `...\Seralyth-Menu-4.8.5\bin\Debug\netstandard2.1`
 - **Notes:** No menu preferences, keybinds, themes, achievements or old version folders were touched.
 
-### 2026-11-25 Ã¢â‚¬â€ Poison Menu (Legal fallback)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Poison Menu (Legal fallback)
 
 - **Tag:** LEGAL + ILLEGAL
 - **Version:** 5.1.8beta
@@ -363,7 +371,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** https://github.com/heycanihavethis/Poison/releases/download/5.1.8beta/Poison.Menu.Legal.dll
 - **Notes:** Illegal still uses `Poison.Menu.dll` from the same release. Both remain one card with a Legal/Illegal version picker.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (injector preference restored)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (injector preference restored)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -371,7 +379,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** All 14 versions still use the exact DLL paths you supplied; injection remains session-only.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (one-click injector versions)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (one-click injector versions)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -379,7 +387,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** Still one version-picker card with mixed tags. Paid still asks for the loader key first and is injected from the private cache.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (exact injection paths)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (exact injection paths)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -387,7 +395,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** Still one version-picker card with mixed tags. Paid keeps its bundled/embedded fallback when the local path is unavailable.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (all versions inject correctly)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (all versions inject correctly)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -395,7 +403,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** Paid still loads from the private cache through the compiled bridge. The original `SeralythPlugin.dll` is backed up and restored after every injection.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (Paid DLL from fresh CDN link)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (Paid DLL from fresh CDN link)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -403,7 +411,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** Tagged ILLEGAL as requested. Still inject-only, still loaded from the private cache through the compiled bridge, and never copied into `BepInEx\plugins`.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (compiled Paid loader)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (compiled Paid loader)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -411,7 +419,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** Fixes the `BadImageFormatException` crash caused by the hand-generated shim, resolves MelonLoader from the game's existing folder for the Paid type scan, and only treats the specific missing-Debug assembly error as a failure. In-game log confirms `Patched with 0 errors`, `Notifications loaded`, and `Loaded menuButtonIndex: 0`.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (Paid loader redirect)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (Paid loader redirect)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -419,7 +427,7 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Local DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** Fixes `Could not load file or assembly 'Seralyth Remake Debug, Version=10.0.4.0'` and no longer reports success while the menu plugin failed.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (Paid DLL bundled)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (Paid DLL bundled)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
@@ -427,103 +435,103 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 - **Download:** Bundled DLL at `Assets\Mods\Seralyth\Seralyth Remake Paid.dll`
 - **Notes:** The old absolute Downloads path remains only as a development fallback.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (Paid staging fix)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (Paid staging fix)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
 - **Version:** 14 builds
 - **What changed:** Seralyth version packs now stage the DLL into `BepInEx\plugins\SeralythMenu\Plugins` with its real filename, so Seralyth's own loader can resolve it. The Paid choice uses exactly `Seralyth Remake Paid.dll`; an existing file there is backed up and restored after the session.
 - **Download:** Local DLL at `C:\Users\kalew\Downloads\Seralyth-Menu-4.8.5 (1)\Seralyth-Menu-4.8.5\bin\Debug\netstandard2.1\Seralyth Remake Paid.dll`
-- **Notes:** Fixes the `Could not load file or assembly 'Seralyth Remake Debug'` error and the false Ã¢â‚¬Å“did not loadÃ¢â‚¬Â result.
+- **Notes:** Fixes the `Could not load file or assembly 'Seralyth Remake Debug'` error and the false ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œdid not loadÃƒÂ¢Ã¢â€šÂ¬Ã‚Â result.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (Paid injection fix)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (Paid injection fix)
 
 - **Tag:** Not a mod (manager)
-- **Version:** Ã¢â‚¬â€
+- **Version:** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â
 - **What changed:** The staged injector now detects BepInEx's `Loading [Seralyth Remake ...]` and `Chainloader startup complete` lines, so a successful Paid injection is no longer reported as a failure. The exact attached `Seralyth Remake Paid.dll` path is checked first for the Paid version.
 - **Download:** Project source
 - **Notes:** Applies to both WPF and Avalonia loaders.
 
-### 2026-11-25 Ã¢â‚¬â€ Seralyth Remake (Paid build)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Seralyth Remake (Paid build)
 
 - **Tag:** LEGAL + ILLEGAL + PAID
-- **Version:** 14 builds Ã¢â‚¬â€ adds `Paid` alongside the original 13
+- **Version:** 14 builds ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â adds `Paid` alongside the original 13
 - **What changed:** Added a key-gated **Paid** choice to the existing Seralyth Remake version picker. It injects `Seralyth Remake Paid.dll` for one session only; it never downloads or installs anything. The card and details panel now show a PAID badge, and the loader asks for the same `LOADER-...` key the bot gives from **Get Loader Key** or after redemption.
 - **Download:** Local DLL at `C:\Users\kalew\Downloads\Seralyth-Menu-4.8.5 (1)\Seralyth-Menu-4.8.5\bin\Debug\netstandard2.1\Seralyth Remake Paid.dll`
-- **Notes:** Choose **Paid** from either **Download / Install** or **Inject** Ã¢â‚¬â€ both routes force injection. The accepted key is cached in `paid-access.json` beside the EXE, with an AppData fallback.
+- **Notes:** Choose **Paid** from either **Download / Install** or **Inject** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â both routes force injection. The accepted key is cached in `paid-access.json` beside the EXE, with an AppData fallback.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (Discord paid access)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (Discord paid access)
 
 - **Tag:** Not a mod (manager)
-- **Version:** Ã¢â‚¬â€
+- **Version:** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â
 - **What changed:** The Discord panel now has a **Redeem key** button and modal in addition to `/redeem`. Redeeming grants the Buyer role (`1548833356504899595`) and the loader-user role, then reuses or creates the user's `LOADER-...` key in `loaders.json`. The Windows and Avalonia loaders validate that key before injecting the Paid build.
 - **Download:** Project source
-- **Notes:** The bot config still contains the token and is bundled with releases Ã¢â‚¬â€ keep the release private. The Buyer role ID was corrected from the old value; an already-running bot is reused rather than duplicated.
+- **Notes:** The bot config still contains the token and is bundled with releases ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â keep the release private. The Buyer role ID was corrected from the old value; an already-running bot is reused rather than duplicated.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (website)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (website)
 
 - **Tag:** Not a mod (manager)
-- **Version:** Ã¢â‚¬â€
+- **Version:** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â
 - **What changed:** Added a dependency-free static website under `Website/` with the loader features, mod gallery, Discord access flow, newest change-log entries and download section. It includes animated gradients, glass cards, scroll reveals, 3D tilt and a responsive layout.
 - **Download:** Project source
 - **Notes:** Set `RELEASE_URL` and `SOURCE_URL` in `Website/script.js` before publishing. The page fetches its own copy of `CHANGELOG.md`.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (bundled Discord bot)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (bundled Discord bot)
 
 - **Tag:** Not a mod (manager)
-- **Version:** Ã¢â‚¬â€
+- **Version:** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â
 - **What changed:** The manager now starts the Discord bot automatically when it launches and stops it on exit. The bot is published into `DiscordBot\` beside the manager and includes the access panel with the loader-user role, code entry, and choose-here-or-DM code delivery. The bot's own self-chat replies were removed.
 - **Download:** Project source
-- **Notes:** The bot's `config.json` is bundled too, so keep the release private Ã¢â‚¬â€ it contains the bot token. An already-running bot is reused instead of starting a duplicate.
+- **Notes:** The bot's `config.json` is bundled too, so keep the release private ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â it contains the bot token. An already-running bot is reused instead of starting a duplicate.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (sound volume)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (sound volume)
 
 - **Tag:** Not a mod (manager)
-- **Version:** Ã¢â‚¬â€
+- **Version:** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â
 - **What changed:** Added a volume slider in Settings for button sounds. It scales the generated chirps from mute to 300%, saves beside the EXE with an AppData fallback, and is available in both the Windows and cross-platform managers.
 - **Download:** Project source
 - **Notes:** The speaker button still mutes/unmutes; the slider controls loudness. Old settings files keep the original volume until changed.
 
-### 2026-11-25 Ã¢â‚¬â€ Skidalyth
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Skidalyth
 
 - **Tag:** ILLEGAL
-- **Version:** Latest Ã¢â‚¬â€ GitHub `Mod` release (`skidalyth.dll`)
+- **Version:** Latest ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â GitHub `Mod` release (`skidalyth.dll`)
 - **What changed:** Added a new card with the GitHub release download, a source-code button and the screenshot you sent. Installs as `skidalyth.dll`.
 - **Download:** https://github.com/Chillzmodz/skidalyth/releases/download/Mod/skidalyth.dll
 - **Notes:** Source: https://github.com/Chillzmodz/skidalyth. Verified HTTP 200 and `application/octet-stream` (5,040,128 bytes) when added. Tag confirmed as ILLEGAL.
 
-### 2026-11-25 Ã¢â‚¬â€ ZynxGTGold (updated DLL)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â ZynxGTGold (updated DLL)
 
 - **Tag:** ILLEGAL
-- **Version:** Latest Ã¢â‚¬â€ updated `ZynxGTGold.dll` (48,128 bytes)
+- **Version:** Latest ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â updated `ZynxGTGold.dll` (48,128 bytes)
 - **What changed:** Replaced the download with the fresh DLL link. The menu's design was changed and its mods were fixed. Tag confirmed as ILLEGAL.
 - **Download:** https://cdn.discordapp.com/attachments/1527853345144832041/1575292911942373467/ZynxGTGold.dll?ex=6b08c159&is=6b076fd9&hm=5b5d88e4324717aa5d28700280ce8a6f2c0a6d7ea59919cdae9883d912bed509&
-- **Notes:** Verified HTTP 200 and `application/x-msdos-program` when added. Discord CDN links expire Ã¢â‚¬â€ ask for a fresh link if the download stops working.
+- **Notes:** Verified HTTP 200 and `application/x-msdos-program` when added. Discord CDN links expire ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â ask for a fresh link if the download stops working.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager (menu change logs)
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager (menu change logs)
 
 - **Tag:** Not a mod (manager)
-- **Version:** Ã¢â‚¬â€
-- **What changed:** Added `WpfApp3/MenuChangeLogs/*.md` Ã¢â‚¬â€ one change log per menu. The manager reads them on each mod's **LOG** button; the files are copied to the output/publish folders and embedded in the EXE so a portable build still shows them.
-- **Download:** Project source Ã¢â‚¬â€ `WpfApp3/MenuChangeLogs/`
+- **Version:** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â
+- **What changed:** Added `WpfApp3/MenuChangeLogs/*.md` ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â one change log per menu. The manager reads them on each mod's **LOG** button; the files are copied to the output/publish folders and embedded in the EXE so a portable build still shows them.
+- **Download:** Project source ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â `WpfApp3/MenuChangeLogs/`
 - **Notes:** Newest entries go at the top of each menu file. Adding a file with the mod id (for example `poison-menu.md`) is enough to wire it up.
 
-### 2026-11-25 Ã¢â‚¬â€ Poison Menu
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Poison Menu
 
 - **Version:** Room Information Overlay 2.0
-- **Added:** Room Information Overlay Ã¢â‚¬â€ Map (City, Forest, Mountains, Vstump, etc), Players (5/10), Gamemode (Casual, Infection, etc), Queue (Default, Competitive, Minigames, etc), and room status so you know if you're still in a code (Yes / Maybe / No-left).
+- **Added:** Room Information Overlay ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Map (City, Forest, Mountains, Vstump, etc), Players (5/10), Gamemode (Casual, Infection, etc), Queue (Default, Competitive, Minigames, etc), and room status so you know if you're still in a code (Yes / Maybe / No-left).
 - **Removed:** Nothing.
 - **Fixed:** Vstump room codes showing a `C` at the start without the `@` (codes like `CSNAKE764` now display properly); platform indicator saying everyone is on Steam (Quest players show correctly now); internal game API drift so the menu keeps working after the last game update.
-- **Known issue:** The platform indicator is still a best guess Ã¢â‚¬â€ some players may show the wrong platform.
+- **Known issue:** The platform indicator is still a best guess ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â some players may show the wrong platform.
 
-### 2026-11-25 Ã¢â‚¬â€ ZynxGTGold
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â ZynxGTGold
 
 - **Tag:** ILLEGAL
-- **Version:** Latest Ã¢â‚¬â€ `ZynxGTGold.dll` (48,128 bytes)
+- **Version:** Latest ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â `ZynxGTGold.dll` (48,128 bytes)
 - **What changed:** Added a new card with a direct download link, ILLEGAL badge and screenshot (`zynxgtgold.png`).
 - **Download:** https://cdn.discordapp.com/attachments/1532383449682546729/1575268932925923408/ZynxGTGold.dll?ex=6b08ab04&is=6b075984&hm=ea67496d262e5afc0bb7fe6ae0cf11db8fe7f1c27f93f69907da8d3ec0002f69&
-- **Notes:** Superseded by the updated `ZynxGTGold.dll` entry above. Discord CDN links expire Ã¢â‚¬â€ ask for a fresh link if the download stops working. Verified HTTP 200 when added.
+- **Notes:** Superseded by the updated `ZynxGTGold.dll` entry above. Discord CDN links expire ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â ask for a fresh link if the download stops working. Verified HTTP 200 when added.
 
-### 2026-11-25 Ã¢â‚¬â€ Manager
+### 2026-11-25 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Manager
 
 - **What changed:** Added this change log. It is copied into both the Windows portable release and the cross-platform builds.
 
@@ -533,8 +541,8 @@ These are the menus already in the manager. Add new dated entries above as they 
 
 ### Seralyth Remake
 
-- **Tag:** LEGAL + ILLEGAL (mixed Ã¢â‚¬â€ depends on the build)
-- **Version:** All builds Ã¢â‚¬â€ 13 versions in one card
+- **Tag:** LEGAL + ILLEGAL (mixed ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â depends on the build)
+- **Version:** All builds ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â 13 versions in one card
 - **What changed:** One card with a version picker; picks `Seralyth Remake <version>.dll` from the configured folders, otherwise asks for the file.
 - **Download:** Local DLLs; source https://github.com/1x1x1x1736/api
 - **Notes:** Builds: Classic, Client, Debug, Free, Legacy, Legal, Lite, Pro, Reborn, Redux, Reforged, Trial, Ultra.
@@ -545,14 +553,14 @@ These are the menus already in the manager. Add new dated entries above as they 
 - **Version:** 1.0.0
 - **What changed:** Added with a direct download link and screenshot; installs as `Novalight.dll`.
 - **Download:** https://cdn.discordapp.com/attachments/1562658015532941434/1574965563552174110/Novalight.dll?ex=6b07907b&is=6b063efb&hm=d96f22f25805b31ce151fec69ee05dbd2aa151052e1b7a39a85a449e3fa7b008
-- **Notes:** Discord CDN link Ã¢â‚¬â€ may expire; ask for a fresh link if needed.
+- **Notes:** Discord CDN link ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â may expire; ask for a fresh link if needed.
 
 ### Spectral
 
 - **Tag:** ILLEGAL
 - **Version:** 1.0.0
 - **What changed:** Added as a local DLL card with screenshot; installs as `Spectral Menu.dll`.
-- **Download:** Local file Ã¢â‚¬â€ `~/Downloads/Spectral Menu.dll`
+- **Download:** Local file ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â `~/Downloads/Spectral Menu.dll`
 - **Notes:** No file picker needed while the local file exists.
 
 ### Malachi Reborn
@@ -561,7 +569,7 @@ These are the menus already in the manager. Add new dated entries above as they 
 - **Version:** 1.0.0
 - **What changed:** Added with a direct download link and screenshot; installs as `Malachis_Menu_Reborn.dll`.
 - **Download:** https://cdn.discordapp.com/attachments/1186432105656373308/1572742092583735386/Malachis_Menu_Reborn.dll?ex=6b0762b7&is=6b061137&hm=e0cb374f717a17c0c8e1f6266c5e4f1acad0907696afcdb390bc130517a38314
-- **Notes:** Discord CDN link Ã¢â‚¬â€ may expire; ask for a fresh link if needed.
+- **Notes:** Discord CDN link ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â may expire; ask for a fresh link if needed.
 
 ### Bark
 
@@ -573,12 +581,12 @@ These are the menus already in the manager. Add new dated entries above as they 
 
 ### Poison Menu
 
-- **Tag:** LEGAL + ILLEGAL (mixed Ã¢â‚¬â€ depends on the build)
-- **Version:** All builds Ã¢â‚¬â€ Legal and Illegal in one card
+- **Tag:** LEGAL + ILLEGAL (mixed ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â depends on the build)
+- **Version:** All builds ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Legal and Illegal in one card
 - **What changed:** One card with a version picker; Legal uses the local DLL, Illegal downloads the GitHub release.
 - **Download:** https://github.com/heycanihavethis/Poison/releases/download/5.1.8beta/Poison.Menu.dll
 - **Notes:** Source: https://github.com/heycanihavethis/Poison
-- **Latest update:** Room Information Overlay 2.0 Ã¢â‚¬â€ see the dated entry above.
+- **Latest update:** Room Information Overlay 2.0 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â see the dated entry above.
 
 ### Lag Menu
 
@@ -594,4 +602,4 @@ These are the menus already in the manager. Add new dated entries above as they 
 - **Version:** Latest
 - **What changed:** Added with a direct download link; installs as `StupidTemplate.dll`.
 - **Download:** https://cdn.discordapp.com/attachments/1516375659419537478/1575036467502383197/StupidTemplate.dll?ex=6b07d284&is=6b068104&hm=b79df84af84ea2fde6d0ad987c841f6cb11dc454e3879ae17b08dfcbdd0cc6fb&
-- **Notes:** Discord CDN link Ã¢â‚¬â€ may expire; ask for a fresh link if needed.
+- **Notes:** Discord CDN link ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â may expire; ask for a fresh link if needed.

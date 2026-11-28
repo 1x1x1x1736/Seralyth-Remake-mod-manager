@@ -19,6 +19,13 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 
 ## Updates
 
+### 2026-11-28 - Debug installer added to v1.2.7
+
+- **Tag:** N/A
+- **Version:** Manager 1.2.7
+- **What changed:** Added `Seralyth.Remake.Debug.Setup.exe`, a public-safe installer that installs the exact `bin\Debug\net9.0-windows\Seralyth Remake.exe` with its required runtime files. Bot config, keys, logs, settings, paid DLL, and mod DLL mirrors are excluded.
+- **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.Debug.Setup.exe
+- **Notes:** The raw Debug EXE stays available for hash verification. Use the installer to run that exact bin build.
 ### 2026-11-28 - Loader v1.2.7 released
 
 - **Tag:** N/A

@@ -19,6 +19,14 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 
 ## Updates
 
+### 2026-11-28 — Loader v1.2.4 released
+
+- **Tag:** N/A
+- **Version:** Manager 1.2.4
+- **What changed:** Republished the Windows loader and Linux x64 build from current sources. The public Release contains only `Seralyth.Remake.exe` and `Seralyth.Remake.Linux.x64.tar.gz`; no mod DLL mirrors are attached. The website download follows the latest Release automatically.
+- **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
+- **Notes:** Published assets contain no source code, Discord token, `config.json`, `loaders.json`, `role-codes.json`, paid DLL or private bot package. No menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated. A local-only Publish EXE button was added for the owner in Debug builds.
+
 ### 2026-11-28 — Loader v1.2.3 released
 
 - **Tag:** N/A

@@ -6,6 +6,7 @@ const RELEASE_BASE =
   'https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/';
 const RELEASE_URL = `${RELEASE_BASE}Seralyth.Remake.exe`;
 const LINUX_URL = `${RELEASE_BASE}Seralyth.Remake.Linux.x64.tar.gz`;
+const DEBUG_SETUP_URL = `${RELEASE_BASE}Seralyth.Remake.Debug.Setup.exe`;
 
 const ROLE_ID = '1575298213135786147';
 const BUYER_ROLE_ID = '1548833356504899595';
@@ -345,6 +346,8 @@ function setupDownload() {
   if (RELEASE_URL) {
     button.href = RELEASE_URL;
     if (linux) linux.href = LINUX_URL;
+    const debugSetup = document.getElementById('downloadDebugSetupBtn');
+    if (debugSetup) debugSetup.href = DEBUG_SETUP_URL;
     return;
   }
 

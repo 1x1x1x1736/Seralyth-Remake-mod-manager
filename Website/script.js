@@ -12,48 +12,193 @@ const BUYER_ROLE_ID = '1548833356504899595';
 
 const THEME_KEY = 'seralyth-website-theme';
 const LAYOUT_KEY = 'seralyth-website-layout';
+const NEW_BADGE_KEY = 'seralyth-website-new-badge';
+
+const PUBLISH_ENDPOINT = '/api/publish';
+const PUBLISH_DEFAULT_ENDPOINT = '/api/publish/default';
+const PUBLISH_STATUS_ENDPOINT = '/api/publish/status';
+const PUBLISH_HEADER = 'X-Seralyth-Local-Publish';
+
+// Bump this whenever a new manager version is published. The NEW badge then
+// clears from its current menu and moves to the next id in the order below.
+const NEW_BADGE_VERSION = 'new-badge-2';
+const NEW_BADGE_ORDER = [
+  'axiom',
+  'atlas-remade',
+  'rexon-menu-free',
+  'zynxgtgold',
+  'stupid-template',
+  'lag-menu',
+  'poison-menu',
+  'bark',
+  'malachi-reborn',
+  'spectral',
+  'novalight',
+  'skidalyth',
+  'seralyth-remake'
+];
 const THEMES = {
-  midnight: { label: 'Midnight', color: '#070b13' },
-  ember: { label: 'Ember', color: '#120a08' },
-  matrix: { label: 'Matrix', color: '#04100a' },
-  rose: { label: 'Rose', color: '#120711' },
-  arctic: { label: 'Arctic', color: '#06111d' }
+  midnight: { label: 'Midnight', color: '#070b13', tip: 'Cyan + violet — the default glow.', colors: ['#070B13', '#00E5FF', '#A56BFF'] },
+  ember: { label: 'Ember', color: '#120a08', tip: 'Warm orange + hot pink ember light.', colors: ['#120A08', '#FF9D6B', '#FF5F8D'] },
+  matrix: { label: 'Matrix', color: '#04100a', tip: 'Terminal green + cyan code glow.', colors: ['#04100A', '#59E0A0', '#7CF2FF'] },
+  rose: { label: 'Rose', color: '#120711', tip: 'Soft pink + violet neon.', colors: ['#120711', '#FF7AC6', '#A56BFF'] },
+  arctic: { label: 'Arctic', color: '#06111d', tip: 'Ice blue + cyan frost.', colors: ['#06111D', '#68B8FF', '#7CF2FF'] }
 };
 const LAYOUTS = {
-  default: { label: 'Default' },
-  compact: { label: 'Compact' },
-  glassy: { label: 'Glassy' },
-  bold: { label: 'Bold' }
+  default: { label: 'Default', tip: 'Balanced spacing and full panels.' },
+  compact: { label: 'Compact', tip: 'Tighter rows — fits more on screen.' },
+  glassy: { label: 'Glassy', tip: 'Frosted translucent surfaces.' },
+  bold: { label: 'Bold', tip: 'High-contrast blocks and borders.' }
 };
 
 // rank is shared by the mod cards and the 1st/2nd/3rd podium. Keep it in sync
 // with the catalog order in the manager (Skidalyth is 2nd place).
 const MODS = [
   { id: 'seralyth-remake', name: 'Seralyth Remake', author: '1x1x1x1_VR12', version: '14 builds', tag: 'mixed', paid: true, rank: 1,
+    updated: '2026-11-25',
     desc: 'Pick one of 13 builds, or the key-gated Paid build that injects without installing.', image: 'seralyth-remake.png' },
   { id: 'skidalyth', name: 'Skidalyth', author: 'Chillzmodz', version: 'Latest', tag: 'illegal', rank: 2,
+    updated: '2026-11-25',
     desc: 'GitHub Mod release download. No source-code button.', image: 'skidalyth.png' },
   { id: 'novalight', name: 'Novalight', author: 'Unknown', version: '1.0.0', tag: 'illegal', rank: 3,
+    updated: '2026-11-25',
     desc: 'Updated Novalight.dll ships with the manager and installs automatically.', image: 'novalight.png' },
   { id: 'spectral', name: 'Spectral', author: 'Unknown', version: '1.0.0', tag: 'illegal', rank: 4,
+    updated: '2026-11-25',
     desc: 'Copies your local Spectral Menu.dll into the plugins folder.', image: 'spectral.png' },
   { id: 'malachi-reborn', name: 'Malachi Reborn', author: 'Unknown', version: '1.0.0', tag: 'illegal', rank: 5,
+    updated: '2026-11-25',
     desc: 'Updated Malachis_Menu_Reborn.dll ships with the manager and installs in one click.', image: 'malachi-reborn.png' },
   { id: 'bark', name: 'Bark', author: 'NgbatzYT', version: '3.0.2', tag: 'legal', rank: 6,
+    updated: '2026-11-25',
     desc: 'GitHub 3.0.2 release download. No source-code button.', image: 'bark.png' },
   { id: 'poison-menu', name: 'Poison Menu', author: 'heycanihavethis', version: '2 builds', tag: 'mixed', rank: 7,
+    updated: '2026-11-25',
     desc: 'Choose Legal or Illegal; the matching DLL is installed for you.', image: 'poison-menu.png' },
   { id: 'lag-menu', name: 'Lag Menu', author: 'MrLag', version: 'Latest', tag: 'illegal', rank: 8,
+    updated: '2026-11-26',
     desc: 'Auto-updates from lagmenu.lol on startup and installs the latest LagMenu.dll directly.', image: 'lag-menu.png' },
   { id: 'stupid-template', name: 'StupidTemplate', author: 'Unknown', version: 'Latest', tag: 'illegal', rank: 9,
+    updated: '2026-11-25',
     desc: 'Updated StupidTemplate.dll ships with the manager and installs directly.', image: null },
   { id: 'zynxgtgold', name: 'ZynxGTGold', author: 'Unknown', version: 'Latest', tag: 'illegal', rank: 10,
+    updated: '2026-11-25',
     desc: 'Downloads ZynxGTGold.dll from its fresh link and installs it.', image: 'zynxgtgold.png' },
+  { id: 'rexon-menu-free', name: 'Rexon Menu Free', author: 'Unknown', version: 'Free', tag: 'illegal', rank: 11,
+    updated: '2026-11-28',
+    desc: 'Bundled Rexon-Menu-Free.dll installs directly; release mirror included.', image: 'rexon-menu-free.png' },
+  { id: 'atlas-remade', name: 'Atlas Remade', author: 'Unknown', version: '1.0.0', tag: 'illegal', rank: 12,
+    updated: '2026-11-28',
+    desc: 'Bundled Atlas Remade.dll installs directly; release mirror included.', image: 'atlas-remade.png' },
+  { id: 'axiom', name: 'Axiom', author: 'Malo', version: 'Latest', tag: 'illegal', rank: 13,
+    updated: '2026-11-28',
+    desc: 'Bundled Axiom.dll installs directly; release mirror included.', image: 'axiom.png' },
 ];
 
 const TAG_LABEL = { legal: 'LEGAL', illegal: 'ILLEGAL', mixed: 'LEGAL + ILLEGAL' };
 const PLACE_LABEL = ['1st place', '2nd place', '3rd place'];
 const PLACE_MEDAL = ['🥇', '🥈', '🥉'];
+
+function resolveNewBadgeId() {
+  let state = null;
+  try {
+    state = JSON.parse(localStorage.getItem(NEW_BADGE_KEY) || 'null');
+  } catch (_) {
+    state = null;
+  }
+
+  const ids = MODS.map(mod => mod.id);
+  const valid = new Set(ids);
+  const fresh = ids.filter(id => !(state?.knownIds || []).includes(id));
+  const firstRun = !state || !state.version;
+
+  if (firstRun) {
+    state = {
+      version: NEW_BADGE_VERSION,
+      id: NEW_BADGE_ORDER[0],
+      knownIds: ids,
+      queue: []
+    };
+  } else {
+    const previousId = state.id;
+    const versionChanged = state.version !== NEW_BADGE_VERSION;
+    state.knownIds = ids;
+    state.queue = (state.queue || []).filter(id => valid.has(id) && !fresh.includes(id));
+    for (const id of fresh) {
+      if (!state.queue.includes(id)) state.queue.push(id);
+    }
+
+    if (versionChanged) {
+      // Update passed: clear the old badge and rotate to the next menu.
+      state.id = '';
+    } else if (fresh.length > 0) {
+      // A newly added menu gets the badge immediately.
+      if (previousId && !state.queue.includes(previousId)) state.queue.unshift(previousId);
+      state.id = fresh[fresh.length - 1];
+      state.queue = state.queue.filter(id => id !== state.id);
+    } else if (!valid.has(previousId)) {
+      state.id = '';
+    }
+
+    if (!state.id || !valid.has(state.id)) {
+      state.id = state.queue.shift() || (() => {
+        const index = NEW_BADGE_ORDER.indexOf(previousId);
+        return NEW_BADGE_ORDER[(index + 1) % NEW_BADGE_ORDER.length];
+      })();
+    }
+
+    state.version = NEW_BADGE_VERSION;
+  }
+
+  try {
+    localStorage.setItem(NEW_BADGE_KEY, JSON.stringify(state));
+  } catch (_) {
+    // localStorage can be disabled; the badge still renders this visit.
+  }
+
+  return state.id;
+}
+
+const NEW_BADGE_ID = resolveNewBadgeId();
+
+const AGE_UNITS = [
+  { limit: 60, seconds: 1, name: 'second' },
+  { limit: 3600, seconds: 60, name: 'minute' },
+  { limit: 86400, seconds: 3600, name: 'hour' },
+  { limit: 604800, seconds: 86400, name: 'day' },
+  { limit: 2592000, seconds: 604800, name: 'week' },
+  { limit: 31536000, seconds: 2592000, name: 'month' },
+  { limit: Infinity, seconds: 31536000, name: 'year' }
+];
+
+function updatedMs(updated) {
+  const time = Date.parse(`${updated}T00:00:00Z`);
+  return Number.isFinite(time) ? time : Date.now();
+}
+
+function ageInfo(updated) {
+  const seconds = Math.max(0, (Date.now() - updatedMs(updated)) / 1000);
+  const unit = AGE_UNITS.find(item => seconds < item.limit) || AGE_UNITS[AGE_UNITS.length - 1];
+  const count = Math.max(1, Math.floor(seconds / unit.seconds));
+  return {
+    text: `Updated ${count} ${unit.name}${count === 1 ? '' : 's'} ago`,
+    tone: seconds < 86400 ? 'fresh' : seconds < 604800 ? 'recent' : seconds < 2592000 ? 'aging' : 'stale'
+  };
+}
+
+function ageMarkup(updated) {
+  if (!updated) return '';
+  const info = ageInfo(updated);
+  return `<span class="menu-age age-${info.tone}" data-updated="${escapeHtml(updated)}" title="Based on this menu's own change log. Turns red after 30 days without an update.">${info.text}</span>`;
+}
+
+function refreshAges() {
+  document.querySelectorAll('[data-updated]').forEach(element => {
+    const info = ageInfo(element.dataset.updated);
+    element.textContent = info.text;
+    element.className = `menu-age age-${info.tone}`;
+  });
+}
 
 function rankedMods() {
   return [...MODS].sort((a, b) => (a.rank ?? 99) - (b.rank ?? 99));
@@ -84,6 +229,7 @@ function renderPodium() {
       ? `<img src="assets/mods/${mod.image}" alt="${escapeHtml(mod.name)} preview" loading="lazy" />`
       : '';
     const shotClass = mod.image ? 'podium-shot' : 'podium-shot placeholder';
+    const newBadge = mod.id === NEW_BADGE_ID ? '<span class="tag tag-new">NEW</span>' : '';
     return `
       <article class="podium-card place-${index + 1}">
         <div class="podium-head">
@@ -94,8 +240,9 @@ function renderPodium() {
         <div class="${shotClass}">${shot}</div>
         <div class="podium-info">
           <h3>${escapeHtml(mod.name)}</h3>
-          <span class="tag tag-${mod.tag}">${TAG_LABEL[mod.tag]}</span>
+          <span class="tag-group"><span class="tag tag-${mod.tag}">${TAG_LABEL[mod.tag]}</span>${newBadge}</span>
           <p>by ${escapeHtml(mod.author)}</p>
+          ${ageMarkup(mod.updated)}
         </div>
       </article>`;
   }).join('');
@@ -112,16 +259,17 @@ function renderMods() {
     const shotClass = mod.image ? 'mod-shot' : 'mod-shot placeholder';
     const rank = rankLabel(mod, index + 1);
     const paidBadge = mod.paid ? '<span class="tag tag-paid">PAID</span>' : '';
+    const newBadge = mod.id === NEW_BADGE_ID ? '<span class="tag tag-new">NEW</span>' : '';
     return `
       <article class="mod-card">
         <div class="${shotClass}">${shot}<span class="rank">#${rank}</span></div>
         <div class="mod-info">
           <div class="mod-top">
             <h3>${escapeHtml(mod.name)}</h3>
-            <span class="tag-group"><span class="tag tag-${mod.tag}">${TAG_LABEL[mod.tag]}</span>${paidBadge}</span>
+            <span class="tag-group"><span class="tag tag-${mod.tag}">${TAG_LABEL[mod.tag]}</span>${paidBadge}${newBadge}</span>
           </div>
           <p>${escapeHtml(mod.desc)}</p>
-          <div class="mod-meta"><span>by ${escapeHtml(mod.author)}</span><span>${escapeHtml(mod.version)}</span></div>
+          <div class="mod-meta"><span>by ${escapeHtml(mod.author)}</span><span>${escapeHtml(mod.version)}</span>${ageMarkup(mod.updated)}</div>
         </div>
       </article>`;
   }).join('');
@@ -208,6 +356,97 @@ function setupDownload() {
   });
 }
 
+function isLocalPreview() {
+  const host = window.location.hostname;
+  return host === 'localhost' || host === '127.0.0.1' || host === '::1';
+}
+
+function showPublishNotice(text, isError = false) {
+  const notice = document.getElementById('publishNotice');
+  if (!notice) return;
+  notice.textContent = text;
+  notice.hidden = false;
+  notice.classList.toggle('error', Boolean(isError));
+}
+
+async function setupPublish() {
+  const button = document.getElementById('publishBtn');
+  if (!button) return;
+
+  if (!isLocalPreview()) {
+    button.addEventListener('click', () => {
+      showPublishNotice('Publish is owner-only. Open http://localhost:8090 to use it.', true);
+    });
+    return;
+  }
+
+  let defaultVersion = '1.2.6';
+  try {
+    const response = await fetch(PUBLISH_DEFAULT_ENDPOINT, { cache: 'no-store' });
+    if (response.ok) {
+      const data = await response.json();
+      if (data.version) defaultVersion = data.version;
+    }
+  } catch {
+    // The button still works; the owner can type the version manually.
+  }
+
+  button.addEventListener('click', async () => {
+    if (button.disabled) return;
+
+    const answer = window.prompt('Version to publish (without v):', defaultVersion);
+    if (!answer) return;
+    const version = answer.trim();
+    if (!/^\d+\.\d+\.\d+$/.test(version)) {
+      showPublishNotice('Use a version like 1.2.6.', true);
+      return;
+    }
+
+    button.disabled = true;
+    showPublishNotice(`Starting v${version}...`);
+
+    try {
+      const response = await fetch(PUBLISH_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', [PUBLISH_HEADER]: '1' },
+        body: JSON.stringify({ version })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || !data.ok) throw new Error(data.error || `HTTP ${response.status}`);
+
+      const pollStatus = async () => {
+        try {
+          const statusResponse = await fetch(PUBLISH_STATUS_ENDPOINT, { cache: 'no-store' });
+          const state = await statusResponse.json();
+          const lines = Array.isArray(state.lines) ? state.lines : [];
+          const last = lines.length ? lines[lines.length - 1] : '';
+
+          if (state.running) {
+            showPublishNotice(`Publishing v${state.version || version}... ${last}`);
+            window.setTimeout(pollStatus, 1500);
+            return;
+          }
+
+          button.disabled = false;
+          if (state.exitCode === 0) {
+            showPublishNotice(`Published v${state.version || version}. GitHub + website are live.`);
+          } else {
+            showPublishNotice(`Publish failed: ${state.error || last || 'unknown error'}`, true);
+          }
+        } catch (error) {
+          button.disabled = false;
+          showPublishNotice(`Status check failed: ${error.message}`, true);
+        }
+      };
+
+      window.setTimeout(pollStatus, 800);
+    } catch (error) {
+      button.disabled = false;
+      showPublishNotice(`Publish failed to start: ${error.message}`, true);
+    }
+  });
+}
+
 function setupCopyRole() {
   const roles = [
     ['copyRole', ROLE_ID],
@@ -242,6 +481,87 @@ function setupThemes() {
   const meta = document.querySelector('meta[name="theme-color"]');
   if (!picker || !toggle || !menu) return;
 
+  const tip = document.getElementById('themeTip');
+  const tipTitle = document.getElementById('themeTipTitle');
+  const tipBody = document.getElementById('themeTipBody');
+  const tipSwatches = document.getElementById('themeTipSwatches');
+
+  const hideTip = () => {
+    if (!tip) return;
+    tip.classList.remove('visible');
+    tip.setAttribute('aria-hidden', 'true');
+  };
+
+  const positionTip = (event, button) => {
+    if (!tip || !button) return;
+    const rect = button.getBoundingClientRect();
+    const width = tip.offsetWidth || 120;
+    const height = tip.offsetHeight || 24;
+    let left;
+    let top;
+
+    if (event && typeof event.clientX === 'number') {
+      // Keep the compact chip centred on the pointer, clamped to this button.
+      left = event.clientX - rect.left - width / 2;
+      top = event.clientY - rect.top - height / 2;
+    } else {
+      // Keyboard focus has no pointer, so centre it in the button.
+      left = (rect.width - width) / 2;
+      top = (rect.height - height) / 2;
+    }
+
+    left = Math.max(2, Math.min(left, rect.width - width - 2));
+    top = Math.max(2, Math.min(top, rect.height - height - 2));
+    tip.style.left = `${Math.round(left)}px`;
+    tip.style.top = `${Math.round(top)}px`;
+  };
+
+  const showTip = (button, event) => {
+    if (!tip || (window.matchMedia && window.matchMedia('(hover: none)').matches)) return;
+    const isTheme = Boolean(button.dataset.theme);
+    const isLayout = Boolean(button.dataset.layout);
+    const data = isTheme
+      ? THEMES[button.dataset.theme]
+      : isLayout
+        ? LAYOUTS[button.dataset.layout]
+        : { label: button.dataset.tipTitle || '', tip: button.dataset.tipBody || '' };
+    if (!data || (!data.label && !data.tip)) return;
+
+    if (tipTitle) tipTitle.textContent = data.label;
+    if (tipBody) tipBody.textContent = data.tip || '';
+    if (tipSwatches) {
+      tipSwatches.replaceChildren();
+      (data.colors || []).forEach((color) => {
+        const swatch = document.createElement('span');
+        swatch.className = 'theme-tooltip-swatch';
+        swatch.style.background = color;
+        tipSwatches.appendChild(swatch);
+      });
+    }
+
+    tip.classList.add('inside-button');
+    if (tip.parentElement !== button) button.appendChild(tip);
+    tip.setAttribute('aria-hidden', 'false');
+    tip.classList.add('visible');
+    positionTip(event, button);
+  };
+
+  const tipTargets = [
+    ...menu.querySelectorAll('[data-theme], [data-layout]'),
+    ...document.querySelectorAll('[data-tip-title]')
+  ];
+  tipTargets.forEach((button) => {
+    button.addEventListener('mouseenter', (event) => showTip(button, event));
+    button.addEventListener('mousemove', (event) => {
+      if (tip && tip.classList.contains('visible')) positionTip(event, button);
+    });
+    button.addEventListener('mouseleave', hideTip);
+    button.addEventListener('focus', () => showTip(button));
+    button.addEventListener('blur', hideTip);
+  });
+  window.addEventListener('scroll', hideTip, { passive: true });
+  window.addEventListener('resize', hideTip);
+
   let currentTheme = 'midnight';
   let currentLayout = 'default';
 
@@ -250,6 +570,7 @@ function setupThemes() {
   };
 
   const close = () => {
+    hideTip();
     picker.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
   };
@@ -442,8 +763,11 @@ function setupTilt() {
 
 renderPodium();
 renderMods();
+refreshAges();
+setInterval(refreshAges, 1000);
 loadChangelog();
 setupDownload();
+setupPublish();
 setupCopyRole();
 setupThemes();
 setupNav();

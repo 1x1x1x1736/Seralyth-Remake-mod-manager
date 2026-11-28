@@ -16,8 +16,9 @@ const NEW_BADGE_KEY = 'seralyth-website-new-badge';
 
 // Bump this whenever a new manager version is published. The NEW badge then
 // clears from its current menu and moves to the next id in the order below.
-const NEW_BADGE_VERSION = 'new-badge-1';
+const NEW_BADGE_VERSION = 'new-badge-2';
 const NEW_BADGE_ORDER = [
+  'axiom',
   'atlas-remade',
   'rexon-menu-free',
   'zynxgtgold',
@@ -84,6 +85,9 @@ const MODS = [
   { id: 'atlas-remade', name: 'Atlas Remade', author: 'Unknown', version: '1.0.0', tag: 'illegal', rank: 12,
     updated: '2026-11-28',
     desc: 'Bundled Atlas Remade.dll installs directly; release mirror included.', image: 'atlas-remade.png' },
+  { id: 'axiom', name: 'Axiom', author: 'Malo', version: 'Latest', tag: 'illegal', rank: 13,
+    updated: '2026-11-28',
+    desc: 'Bundled Axiom.dll installs directly; release mirror included.', image: 'axiom.png' },
 ];
 
 const TAG_LABEL = { legal: 'LEGAL', illegal: 'ILLEGAL', mixed: 'LEGAL + ILLEGAL' };
@@ -115,6 +119,9 @@ function resolveNewBadgeId() {
     const versionChanged = state.version !== NEW_BADGE_VERSION;
     state.knownIds = ids;
     state.queue = (state.queue || []).filter(id => valid.has(id) && !fresh.includes(id));
+    for (const id of fresh) {
+      if (!state.queue.includes(id)) state.queue.push(id);
+    }
 
     if (versionChanged) {
       // Update passed: clear the old badge and rotate to the next menu.

@@ -19,6 +19,22 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 
 ## Updates
 
+### 2026-11-28 — Loader v1.2.3 released
+
+- **Tag:** N/A
+- **Version:** Manager 1.2.3
+- **What changed:** Published the Windows loader and Linux x64 build with the Axiom ILLEGAL card, its bundled DLL and icon, and the moving NEW badge now on Axiom.
+- **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe
+- **Notes:** Published assets contain no source code, Discord token, `config.json`, `loaders.json`, `role-codes.json`, paid DLL or private bot package. No menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
+
+### 2026-11-28 — Axiom by Malo
+
+- **Tag:** ILLEGAL
+- **Version:** Latest
+- **What changed:** Added `Axiom.dll` by Malo as rank 13 in the manager library and on the website with the supplied icon. It uses the bundled DLL with a Release mirror fallback and carries the single moving NEW badge. Seralyth Remake, Skidalyth and Novalight remain the top three ranks.
+- **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.exe (`Axiom.dll` is also mirrored as a Release asset).
+- **Notes:** Tag stays ILLEGAL. The DLL and screenshot are bundled into the manager and published on the website; no source code, bot config or token is added to the public repository. No menu preference, keybind, theme, achievement, room/vote state or per-version config folder is touched. Paid stays inject-only and key-gated.
+
 ### 2026-11-28 — Loader v1.2.2 released
 
 - **Tag:** N/A

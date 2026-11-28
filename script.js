@@ -14,6 +14,11 @@ const THEME_KEY = 'seralyth-website-theme';
 const LAYOUT_KEY = 'seralyth-website-layout';
 const NEW_BADGE_KEY = 'seralyth-website-new-badge';
 
+const PUBLISH_ENDPOINT = '/api/publish';
+const PUBLISH_DEFAULT_ENDPOINT = '/api/publish/default';
+const PUBLISH_STATUS_ENDPOINT = '/api/publish/status';
+const PUBLISH_HEADER = 'X-Seralyth-Local-Publish';
+
 // Bump this whenever a new manager version is published. The NEW badge then
 // clears from its current menu and moves to the next id in the order below.
 const NEW_BADGE_VERSION = 'new-badge-2';
@@ -351,6 +356,97 @@ function setupDownload() {
   });
 }
 
+function isLocalPreview() {
+  const host = window.location.hostname;
+  return host === 'localhost' || host === '127.0.0.1' || host === '::1';
+}
+
+function showPublishNotice(text, isError = false) {
+  const notice = document.getElementById('publishNotice');
+  if (!notice) return;
+  notice.textContent = text;
+  notice.hidden = false;
+  notice.classList.toggle('error', Boolean(isError));
+}
+
+async function setupPublish() {
+  const button = document.getElementById('publishBtn');
+  if (!button) return;
+
+  if (!isLocalPreview()) {
+    button.addEventListener('click', () => {
+      showPublishNotice('Publish is owner-only. Open http://localhost:8090 to use it.', true);
+    });
+    return;
+  }
+
+  let defaultVersion = '1.2.6';
+  try {
+    const response = await fetch(PUBLISH_DEFAULT_ENDPOINT, { cache: 'no-store' });
+    if (response.ok) {
+      const data = await response.json();
+      if (data.version) defaultVersion = data.version;
+    }
+  } catch {
+    // The button still works; the owner can type the version manually.
+  }
+
+  button.addEventListener('click', async () => {
+    if (button.disabled) return;
+
+    const answer = window.prompt('Version to publish (without v):', defaultVersion);
+    if (!answer) return;
+    const version = answer.trim();
+    if (!/^\d+\.\d+\.\d+$/.test(version)) {
+      showPublishNotice('Use a version like 1.2.6.', true);
+      return;
+    }
+
+    button.disabled = true;
+    showPublishNotice(`Starting v${version}...`);
+
+    try {
+      const response = await fetch(PUBLISH_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', [PUBLISH_HEADER]: '1' },
+        body: JSON.stringify({ version })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || !data.ok) throw new Error(data.error || `HTTP ${response.status}`);
+
+      const pollStatus = async () => {
+        try {
+          const statusResponse = await fetch(PUBLISH_STATUS_ENDPOINT, { cache: 'no-store' });
+          const state = await statusResponse.json();
+          const lines = Array.isArray(state.lines) ? state.lines : [];
+          const last = lines.length ? lines[lines.length - 1] : '';
+
+          if (state.running) {
+            showPublishNotice(`Publishing v${state.version || version}... ${last}`);
+            window.setTimeout(pollStatus, 1500);
+            return;
+          }
+
+          button.disabled = false;
+          if (state.exitCode === 0) {
+            showPublishNotice(`Published v${state.version || version}. GitHub + website are live.`);
+          } else {
+            showPublishNotice(`Publish failed: ${state.error || last || 'unknown error'}`, true);
+          }
+        } catch (error) {
+          button.disabled = false;
+          showPublishNotice(`Status check failed: ${error.message}`, true);
+        }
+      };
+
+      window.setTimeout(pollStatus, 800);
+    } catch (error) {
+      button.disabled = false;
+      showPublishNotice(`Publish failed to start: ${error.message}`, true);
+    }
+  });
+}
+
 function setupCopyRole() {
   const roles = [
     ['copyRole', ROLE_ID],
@@ -423,9 +519,13 @@ function setupThemes() {
   const showTip = (button, event) => {
     if (!tip || (window.matchMedia && window.matchMedia('(hover: none)').matches)) return;
     const isTheme = Boolean(button.dataset.theme);
-    const key = isTheme ? button.dataset.theme : button.dataset.layout;
-    const data = isTheme ? THEMES[key] : LAYOUTS[key];
-    if (!data) return;
+    const isLayout = Boolean(button.dataset.layout);
+    const data = isTheme
+      ? THEMES[button.dataset.theme]
+      : isLayout
+        ? LAYOUTS[button.dataset.layout]
+        : { label: button.dataset.tipTitle || '', tip: button.dataset.tipBody || '' };
+    if (!data || (!data.label && !data.tip)) return;
 
     if (tipTitle) tipTitle.textContent = data.label;
     if (tipBody) tipBody.textContent = data.tip || '';
@@ -446,7 +546,11 @@ function setupThemes() {
     positionTip(event, button);
   };
 
-  menu.querySelectorAll('[data-theme], [data-layout]').forEach((button) => {
+  const tipTargets = [
+    ...menu.querySelectorAll('[data-theme], [data-layout]'),
+    ...document.querySelectorAll('[data-tip-title]')
+  ];
+  tipTargets.forEach((button) => {
     button.addEventListener('mouseenter', (event) => showTip(button, event));
     button.addEventListener('mousemove', (event) => {
       if (tip && tip.classList.contains('visible')) positionTip(event, button);
@@ -663,6 +767,7 @@ refreshAges();
 setInterval(refreshAges, 1000);
 loadChangelog();
 setupDownload();
+setupPublish();
 setupCopyRole();
 setupThemes();
 setupNav();

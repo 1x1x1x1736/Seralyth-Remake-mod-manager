@@ -375,7 +375,8 @@ async function setupPublish() {
 
   if (!isLocalPreview()) {
     button.addEventListener('click', () => {
-      showPublishNotice('Publish is owner-only. Open http://localhost:8090 to use it.', true);
+      showPublishNotice('Opening your local publisher... If nothing opens, go to http://localhost:8090');
+      window.open('http://localhost:8090/?publish=1', '_blank', 'noopener');
     });
     return;
   }
@@ -445,6 +446,10 @@ async function setupPublish() {
       showPublishNotice(`Publish failed to start: ${error.message}`, true);
     }
   });
+
+  if (new URLSearchParams(window.location.search).has('publish')) {
+    window.setTimeout(() => button.click(), 250);
+  }
 }
 
 function setupCopyRole() {

@@ -15,6 +15,7 @@ const LAYOUT_KEY = 'seralyth-website-layout';
 const NEW_BADGE_KEY = 'seralyth-website-new-badge';
 
 const PUBLISH_ENDPOINT = '/api/publish';
+const PUBLISH_EXE_ENDPOINT = '/api/publish/exe';
 const PUBLISH_DEFAULT_ENDPOINT = '/api/publish/default';
 const PUBLISH_STATUS_ENDPOINT = '/api/publish/status';
 const PUBLISH_HEADER = 'X-Seralyth-Local-Publish';
@@ -361,8 +362,8 @@ function isLocalPreview() {
   return host === 'localhost' || host === '127.0.0.1' || host === '::1';
 }
 
-function showPublishNotice(text, isError = false) {
-  const notice = document.getElementById('publishNotice');
+function showPublishNotice(text, isError = false, inModal = false) {
+  const notice = document.getElementById(inModal ? 'publishModalNotice' : 'publishNotice');
   if (!notice) return;
   notice.textContent = text;
   notice.hidden = false;
@@ -381,6 +382,16 @@ async function setupPublish() {
     return;
   }
 
+  const modal = document.getElementById('publishModal');
+  const fileInput = document.getElementById('publishFile');
+  const fileText = document.getElementById('publishFileText');
+  const versionInput = document.getElementById('publishVersion');
+  const confirm = document.getElementById('publishConfirm');
+  const cancel = document.getElementById('publishCancel');
+  const close = document.getElementById('publishModalClose');
+
+  if (!modal || !fileInput || !versionInput || !confirm) return;
+
   let defaultVersion = '1.2.6';
   try {
     const response = await fetch(PUBLISH_DEFAULT_ENDPOINT, { cache: 'no-store' });
@@ -389,28 +400,68 @@ async function setupPublish() {
       if (data.version) defaultVersion = data.version;
     }
   } catch {
-    // The button still works; the owner can type the version manually.
+    // The owner can still type the version manually.
   }
+  versionInput.value = defaultVersion;
 
-  button.addEventListener('click', async () => {
-    if (button.disabled) return;
+  const openModal = () => {
+    modal.hidden = false;
+    document.body.classList.add('modal-open');
+    window.setTimeout(() => fileInput.focus(), 60);
+  };
 
-    const answer = window.prompt('Version to publish (without v):', defaultVersion);
-    if (!answer) return;
-    const version = answer.trim();
-    if (!/^\d+\.\d+\.\d+$/.test(version)) {
-      showPublishNotice('Use a version like 1.2.6.', true);
+  const closeModal = () => {
+    if (confirm.disabled) return;
+    modal.hidden = true;
+    document.body.classList.remove('modal-open');
+  };
+
+  button.addEventListener('click', openModal);
+  if (cancel) cancel.addEventListener('click', closeModal);
+  if (close) close.addEventListener('click', closeModal);
+  modal.addEventListener('click', (event) => {
+    if (event.target === modal) closeModal();
+  });
+
+  fileInput.addEventListener('change', () => {
+    const file = fileInput.files && fileInput.files[0];
+    if (fileText) fileText.textContent = file ? file.name : 'Click to choose Seralyth Remake.exe';
+    showPublishNotice('', false, true);
+    const notice = document.getElementById('publishModalNotice');
+    if (notice) notice.hidden = true;
+  });
+
+  confirm.addEventListener('click', async () => {
+    if (confirm.disabled) return;
+
+    const file = fileInput.files && fileInput.files[0];
+    if (!file) {
+      showPublishNotice('Choose the bin/Debug EXE first.', true, true);
       return;
     }
 
-    button.disabled = true;
-    showPublishNotice(`Starting v${version}...`);
+    const version = versionInput.value.trim();
+    if (!/^\d+\.\d+\.\d+$/.test(version)) {
+      showPublishNotice('Use a version like 1.2.6.', true, true);
+      return;
+    }
+
+    confirm.disabled = true;
+    showPublishNotice(`Reading ${file.name}...`, false, true);
 
     try {
-      const response = await fetch(PUBLISH_ENDPOINT, {
+      const buffer = await file.arrayBuffer();
+      showPublishNotice('Uploading EXE to the local publisher...', false, true);
+
+      const response = await fetch(PUBLISH_EXE_ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', [PUBLISH_HEADER]: '1' },
-        body: JSON.stringify({ version })
+        headers: {
+          'Content-Type': 'application/octet-stream',
+          [PUBLISH_HEADER]: '1',
+          'X-Publish-Version': version,
+          'X-Publish-File-Name': encodeURIComponent(file.name)
+        },
+        body: buffer
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || !data.ok) throw new Error(data.error || `HTTP ${response.status}`);
@@ -423,32 +474,32 @@ async function setupPublish() {
           const last = lines.length ? lines[lines.length - 1] : '';
 
           if (state.running) {
-            showPublishNotice(`Publishing v${state.version || version}... ${last}`);
+            showPublishNotice(`Publishing v${state.version || version}... ${last}`, false, true);
             window.setTimeout(pollStatus, 1500);
             return;
           }
 
-          button.disabled = false;
           if (state.exitCode === 0) {
-            showPublishNotice(`Published v${state.version || version}. GitHub + website are live.`);
+            showPublishNotice(`Published v${state.version || version}. GitHub + website are live.`, false, true);
           } else {
-            showPublishNotice(`Publish failed: ${state.error || last || 'unknown error'}`, true);
+            showPublishNotice(`Publish failed: ${state.error || last || 'unknown error'}`, true, true);
           }
+          confirm.disabled = false;
         } catch (error) {
-          button.disabled = false;
-          showPublishNotice(`Status check failed: ${error.message}`, true);
+          showPublishNotice(`Status check failed: ${error.message}`, true, true);
+          confirm.disabled = false;
         }
       };
 
       window.setTimeout(pollStatus, 800);
     } catch (error) {
-      button.disabled = false;
-      showPublishNotice(`Publish failed to start: ${error.message}`, true);
+      showPublishNotice(`Publish failed to start: ${error.message}`, true, true);
+      confirm.disabled = false;
     }
   });
 
   if (new URLSearchParams(window.location.search).has('publish')) {
-    window.setTimeout(() => button.click(), 250);
+    window.setTimeout(openModal, 250);
   }
 }
 

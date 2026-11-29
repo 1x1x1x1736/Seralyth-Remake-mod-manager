@@ -4,8 +4,9 @@
 // ---------------------------------------------------------------------------
 const RELEASE_BASE =
   'https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/';
-const RELEASE_URL = `${RELEASE_BASE}Seralyth.Remake.exe`;
+const LINUX_DEB_URL = `${RELEASE_BASE}Seralyth.Remake.Linux.Setup.deb`;
 const LINUX_URL = `${RELEASE_BASE}Seralyth.Remake.Linux.x64.tar.gz`;
+const DEBUG_EXE_URL = `${RELEASE_BASE}Seralyth.Remake.Debug.exe`;
 const DEBUG_SETUP_URL = `${RELEASE_BASE}Seralyth.Remake.Debug.Setup.exe`;
 
 const ROLE_ID = '1575298213135786147';
@@ -338,24 +339,26 @@ async function loadChangelog() {
 }
 
 function setupDownload() {
-  const button = document.getElementById('downloadBtn');
+  const deb = document.getElementById('downloadLinuxDebBtn');
   const notice = document.getElementById('downloadNotice');
-  if (!button) return;
+  if (!deb) return;
 
   const linux = document.getElementById('downloadLinuxBtn');
-  if (RELEASE_URL) {
-    button.href = RELEASE_URL;
+  const debugExe = document.getElementById('downloadDebugBtn');
+  const debugSetup = document.getElementById('downloadDebugSetupBtn');
+  if (LINUX_DEB_URL) {
+    deb.href = LINUX_DEB_URL;
     if (linux) linux.href = LINUX_URL;
-    const debugSetup = document.getElementById('downloadDebugSetupBtn');
+    if (debugExe) debugExe.href = DEBUG_EXE_URL;
     if (debugSetup) debugSetup.href = DEBUG_SETUP_URL;
     return;
   }
 
-  button.href = '#';
-  button.addEventListener('click', (event) => {
+  deb.href = '#';
+  deb.addEventListener('click', (event) => {
     event.preventDefault();
     if (!notice) return;
-    notice.textContent = 'No download link set yet. Open Website/script.js and set RELEASE_URL.';
+    notice.textContent = 'No download link set yet. Open Website/script.js and set LINUX_DEB_URL.';
     notice.hidden = false;
   });
 }

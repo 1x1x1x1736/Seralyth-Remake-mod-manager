@@ -13,11 +13,11 @@ Both apps share the same catalog, models and services, so features and tags stay
 
 Stable site: **https://1x1x1x1736.github.io/Seralyth-Remake-mod-manager/** (GitHub Pages + GitHub Releases, no payment required).
 
-Windows: get the portable `Seralyth.Remake.exe` from [GitHub Releases](https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest). The installed build puts the manager in `%LOCALAPPDATA%\Seralyth Remake`, creates Start Menu and desktop shortcuts, and adds an entry to Apps & features.
+Windows: get `Seralyth.Remake.Debug.Setup.exe` from [GitHub Releases](https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest). It installs the exact bin Debug build into `%LOCALAPPDATA%\Seralyth Remake Debug`, creates shortcuts, and adds an entry to Apps & features. The raw `Seralyth.Remake.Debug.exe` needs its build folder beside it.
 
-Linux x64: download `Seralyth.Remake.Linux.x64.tar.gz` from [GitHub Releases](https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest). Extract it, then run `Seralyth Remake` from the extracted folder. It is self-contained, so no .NET install is needed.
+Linux x64: download `Seralyth.Remake.Linux.Setup.deb` from [GitHub Releases](https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest) and install it with `sudo apt install ./Seralyth.Remake.Linux.Setup.deb`. A portable `Seralyth.Remake.Linux.x64.tar.gz` is also available; extract it and run `Seralyth Remake`. Both are self-contained, so no .NET install is needed.
 
-The manager bundles the updated Novalight, Malachi Reborn, Lag Menu and StupidTemplate DLLs; Lag Menu, Novalight and StupidTemplate also have stable GitHub Releases fallbacks. The Discord bot folder is not published because its `config.json` contains a live token — add your own private copy beside the EXE if you use the access bot.
+The manager bundles the updated Novalight, Malachi Reborn, Lag Menu and StupidTemplate DLLs; Lag Menu, Novalight and StupidTemplate also have stable GitHub Releases fallbacks. The Discord bot folder is not published because its `config.json` contains a live token — add your own private copy beside a build if you use the access bot.
 
 macOS and other Linux architectures: build the Avalonia app with `Publish-CrossPlatform.ps1` (see below).
 
@@ -31,7 +31,7 @@ macOS and other Linux architectures: build the Avalonia app with `Publish-CrossP
 - Settings page for the plugins folder, app name, theme colour, five website-style palettes (Midnight, Ember, Matrix, Rose, Arctic), button sounds and a volume slider that goes up to 300%.
 - Static website design picker: five colour palettes plus four layouts (Default, Compact, Glassy, Bold), saved per browser.
 - Optional private GitHub auto-updates: point the manager at a private repo with `versions.json`, sign in with a GitHub device code, and changed DLLs are hash-verified before replacing existing installs. See [PRIVATE_GITHUB_UPDATES.md](PRIVATE_GITHUB_UPDATES.md).
-- Public manager update notifier: on startup the Windows loader compares its version with the newest GitHub release. **Yes** downloads the new EXE from the website release now; **No** waits 5 minutes and then downloads it automatically. Downloads are checksum-verified and use a versioned filename.
+- Public manager update notifier: on startup the Windows loader compares its version with the newest GitHub release. **Yes** downloads the new Debug installer from the website release now; **No** waits 5 minutes and then downloads it automatically. Downloads are checksum-verified and use a versioned filename.
 - Lag Menu auto updater: on startup the manager fetches `http://lagmenu.lol/Install/LagMenu.dll`, verifies it, and uses the cached latest copy for install/inject. The bundled copy remains a fallback offline.
 - Bundled Discord bot: the manager starts it on launch and stops it on exit. It creates an access panel with the loader-user role, code entry, code delivery in the channel or DMs, and **Redeem key** for paid access. The loader can also show a welcome card that issues a 4-digit role code; pasting it into **I have a code** grants Loader User only. Redeeming a purchased key grants the Buyer role and reuses your `LOADER-...` key. The bot config is kept private and is not included in the public download.
 - Seralyth Remake now has 14 builds, including a key-gated **Paid** build that injects only. PAID badges appear on the card and details panel.

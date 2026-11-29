@@ -19,6 +19,14 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 
 ## Updates
 
+### 2026-11-28 â€” Linux installer and release layout
+
+- **Tag:** N/A
+- **Version:** Manager 1.2.8
+- **What changed:** Removed the Windows `Seralyth.Remake.exe` release asset and its website button. Added `Seralyth.Remake.Linux.Setup.deb` as the primary Linux download while keeping `Seralyth.Remake.Linux.x64.tar.gz` as a portable fallback; the public updater now downloads the Debug installer.
+- **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.Linux.Setup.deb
+- **Notes:** Debug EXE and Debug Setup remain in the release. No source code, Discord token, configs, paid DLL or private bot package.
+
 ### 2026-11-28 - Loader v1.2.8 released
 
 - **Tag:** N/A

@@ -19,7 +19,15 @@ For menu-specific history, add a dated entry to `WpfApp3/MenuChangeLogs/<mod-id>
 
 ## Updates
 
-### 2026-11-28 â€” Linux installer and release layout
+### 2026-11-28 - Loader role codes grant automatically
+
+- **Tag:** N/A
+- **Version:** Manager 1.2.8
+- **What changed:** The loader's 4-digit role code is now used automatically by the bundled Discord bot. Clicking "Yes, grant my role" writes the code to the bot ledger and the bot grants Loader User to the server owner; no code entry or copy/paste is needed. The bot watches the ledger every few seconds, keeps the 10-minute expiry and single-use rule, and never grants Buyer or a paid key.
+- **Download:** https://github.com/1x1x1x1736/Seralyth-Remake-mod-manager/releases/latest/download/Seralyth.Remake.Debug.Setup.exe
+- **Notes:** Manual /redeem and "I have a code" remain available as fallbacks. The bot role must sit above Loader User in the server role hierarchy.
+
+### 2026-11-28 - Linux installer and release layout
 
 - **Tag:** N/A
 - **Version:** Manager 1.2.8
